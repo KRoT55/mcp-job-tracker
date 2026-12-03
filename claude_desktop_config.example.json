@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "job-tracker": {
+      "command": "C:\\path\\to\\16-mcp-job-tracker\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "mcp_job_tracker"],
+      "env": { "JOB_TRACKER_DB": "C:\\Users\\you\\.job-tracker\\jobs.db" }
+    }
+  }
+}
