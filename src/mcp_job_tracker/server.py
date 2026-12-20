@@ -6,6 +6,7 @@ Claude Desktop config (claude_desktop_config.json):
 from __future__ import annotations
 
 import inspect
+import sys
 
 from mcp.server.mcpserver import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
@@ -110,4 +111,5 @@ def pipeline_stats() -> str:
 
 
 def main() -> None:
+    print("mcp-job-tracker · made by KRoT55 · github.com/KRoT55", file=sys.stderr)
     mcp.run("stdio")

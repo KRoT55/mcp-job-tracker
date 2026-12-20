@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import os
+import sys
 import tempfile
 from datetime import date, timedelta
 from pathlib import Path
@@ -68,6 +69,7 @@ def funnel_png(s: dict, path: Path, demo: bool) -> Path:
 
 
 def main(demo: bool = False) -> None:
+    print("mcp-job-tracker · made by KRoT55 · github.com/KRoT55", file=sys.stderr)
     db = cfg.DB_PATH
     if demo:
         db = Path(tempfile.mkdtemp()) / "demo.db"
